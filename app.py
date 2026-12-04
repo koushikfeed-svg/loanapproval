@@ -29,8 +29,8 @@ if st.button("Predict Loan Approval"):
 
   input_data = pd.DataFrame({
       'Income':[income],
-      'Credit_Score':[credit score],
-      'Loan_Amount':[loan amount]
+      'Credit_Score':[credit_score],
+      'Loan_Amount':[loan_amount]
   })
 
   prediction = model.predict(input_data)[0]
